@@ -14,9 +14,9 @@
     // CI builds it before `wrangler deploy`, so it is never committed.
     "directory": "./dist",
 
-    // Exposes the bundle to a Worker as `env.ASSETS`. Harmless for this
-    // assets-only deploy, and required the moment an entry point is added.
-    "binding": "ASSETS",
+    // NOTE: do NOT set `assets.binding` here. Wrangler rejects it with
+    // "Cannot use assets with a binding in an assets-only Worker".
+    // Re-add `"binding": "ASSETS"` only alongside a Worker entry point (`main`).
 
     // Serve dist/index.html for unknown paths, so a hard refresh on any
     // client-side route still resolves instead of returning 404.
