@@ -1,0 +1,178 @@
+[
+  {
+    "id": "ex-001",
+    "zone": 1,
+    "titleUz": "Tashkent Moliya-Iqtisodiyot Instituti Tashkil Topishi",
+    "titleEn": "Founding of the Tashkent Finance and Economics Institute",
+    "year": 1931,
+    "descriptionUz": "1931-yilda tashkil topgan institut universitetning poydevorini qo‘ydi. Ushbu eksponat asos solinish davri hujjatlari va tarixiy fotosuratlarini o‘z ichiga oladi.",
+    "descriptionEn": "Founded in 1931, the institute laid the foundation of the university. This exhibit presents founding-era documents and historical photographs.",
+    "aspectRatio": 1.33,
+    "imageUrl": null
+  },
+  {
+    "id": "ex-002",
+    "zone": 1,
+    "titleUz": "Dastlabki O‘quv Binolari",
+    "titleEn": "First Academic Buildings",
+    "year": 1931,
+    "descriptionUz": "Universitetning ilk o‘quv binolari va arxitekturasi. Hozirgi kampusning tarixiy ildizlari.",
+    "descriptionEn": "The university's first academic buildings and architecture — the historical roots of today's campus.",
+    "aspectRatio": 1.33,
+    "imageUrl": null
+  },
+  {
+    "id": "ex-003",
+    "zone": 1,
+    "titleUz": "1930-yillardagi Talabalar",
+    "titleEn": "Students of the 1930s",
+    "year": 1935,
+    "descriptionUz": "Ilk talabalar avlodi — iqtisodiy ta’limning asoschilarining portretlari va o‘quv hayoti lavhalari.",
+    "descriptionEn": "The first generation of students — portraits and scenes of academic life of the founders of economic education.",
+    "aspectRatio": 1.33,
+    "imageUrl": null
+  },
+  {
+    "id": "ex-004",
+    "zone": 1,
+    "titleUz": "Ustava va Dastlabki Nizomlar",
+    "titleEn": "Charter and First Regulations",
+    "year": 1931,
+    "descriptionUz": "Institutning dastlabki ustavasi va o‘quv nizomlari — akademik an’analarining yozma asoslari.",
+    "descriptionEn": "The institute's first charter and academic regulations — the written basis of academic traditions.",
+    "aspectRatio": 1.0,
+    "imageUrl": null
+  },
+  {
+    "id": "ex-005",
+    "zone": 2,
+    "titleUz": "Rektor Portreti — 1931",
+    "titleEn": "Rector Portrait — 1931",
+    "year": 1931,
+    "descriptionUz": "Universitetning birinchi rektorlari davri. Oltin ramkali portretlar galereyasi — akademik rahbarlik tarixi.",
+    "descriptionEn": "The era of the university's first rectors. A golden-framed portrait gallery — the history of academic leadership.",
+    "aspectRatio": 0.8,
+    "imageUrl": null
+  },
+  {
+    "id": "ex-006",
+    "zone": 2,
+    "titleUz": "Rektor Portreti — 1950",
+    "titleEn": "Rector Portrait — 1950",
+    "year": 1950,
+    "descriptionUz": "Urushdan keyingi tiklanish davri rektorlari. Institutning barqaror rivojlanish bosqichi.",
+    "descriptionEn": "Rectors of the post-war reconstruction era — a period of steady institutional growth.",
+    "aspectRatio": 0.8,
+    "imageUrl": null
+  },
+  {
+    "id": "ex-007",
+    "zone": 2,
+    "titleUz": "Rektor Portreti — 1970",
+    "titleEn": "Rector Portrait — 1970",
+    "year": 1970,
+    "descriptionUz": "Kengayish va yangi fakultetlar tashkil topgan davr rahbarlari.",
+    "descriptionEn": "Leaders of the expansion era, when new faculties were established.",
+    "aspectRatio": 0.8,
+    "imageUrl": null
+  },
+  {
+    "id": "ex-008",
+    "zone": 2,
+    "titleUz": "Rektor Portreti — 1990",
+    "titleEn": "Rector Portrait — 1990",
+    "year": 1990,
+    "descriptionUz": "Mustaqillik davri — universitetning yangi rivojlanish strategiyasi asoschilari.",
+    "descriptionEn": "The independence era — founders of the university's new development strategy.",
+    "aspectRatio": 0.8,
+    "imageUrl": null
+  },
+  {
+    "id": "ex-009",
+    "zone": 2,
+    "titleUz": "Rektor Portreti — 2010",
+    "titleEn": "Rector Portrait — 2010",
+    "year": 2010,
+    "descriptionUz": "Zamonaviy davr rahbarlari — xalqaro hamkorlik va raqamli transformatsiya yetakchilari.",
+    "descriptionEn": "Modern-era leaders — champions of international cooperation and digital transformation.",
+    "aspectRatio": 0.8,
+    "imageUrl": null
+  },
+  {
+    "id": "ex-010",
+    "zone": 3,
+    "titleUz": "Oltin Globus — Raqamli Iqtisodiyot",
+    "titleEn": "Golden Globe — Digital Economy",
+    "year": 2024,
+    "descriptionUz": "Global iqtisodiy hamkorlik va raqamli transformatsiyani ramzlovchi aylanuvchi golografik globus.",
+    "descriptionEn": "A rotating holographic globe symbolizing global economic cooperation and digital transformation.",
+    "aspectRatio": 1.0,
+    "imageUrl": null
+  },
+  {
+    "id": "ex-011",
+    "zone": 3,
+    "titleUz": "Kampus Modeli — Zamonaviy TDIU",
+    "titleEn": "Campus Model — Modern TSUE",
+    "year": 2023,
+    "descriptionUz": "Universitet kampusining stilizatsiyalangan 3D modeli — zamonaviy arxitektura va o‘quv muhiti.",
+    "descriptionEn": "A stylized 3D model of the university campus — modern architecture and learning environment.",
+    "aspectRatio": 1.33,
+    "imageUrl": null
+  },
+  {
+    "id": "ex-012",
+    "zone": 3,
+    "titleUz": "Ma’lumotlar Kubi — Big Data va AI",
+    "titleEn": "Data Cube — Big Data & AI",
+    "year": 2024,
+    "descriptionUz": "Yorug‘ ma’lumotlar kubi — katta ma’lumotlar, sun’iy intellekt va iqtisodiy tahlil kelajagi.",
+    "descriptionEn": "A glowing data cube — the future of big data, artificial intelligence and economic analytics.",
+    "aspectRatio": 1.0,
+    "imageUrl": null
+  },
+  {
+    "id": "ex-013",
+    "zone": 4,
+    "titleUz": "Xalqaro Mukofotlar",
+    "titleEn": "International Awards",
+    "year": 2022,
+    "descriptionUz": "Universitetning xalqaro e’tiroflari va mukofotlari — yoritilgan vitrinalarda saqlanadi.",
+    "descriptionEn": "The university's international awards and honors, preserved in illuminated display cases.",
+    "aspectRatio": 1.33,
+    "imageUrl": null
+  },
+  {
+    "id": "ex-014",
+    "zone": 4,
+    "titleUz": "Diplomlar va E’tiroflar",
+    "titleEn": "Diplomas & Recognitions",
+    "year": 2023,
+    "descriptionUz": "Akademik yutuqlar diplomlari va xalqaro tashkilotlar e’tiroflari.",
+    "descriptionEn": "Diplomas of academic achievement and recognitions from international organizations.",
+    "aspectRatio": 1.33,
+    "imageUrl": null
+  },
+  {
+    "id": "ex-015",
+    "zone": 4,
+    "titleUz": "Reytinglardagi Yutuqlar",
+    "titleEn": "Ranking Achievements",
+    "year": 2024,
+    "descriptionUz": "Jahon va mintaqaviy universitet reytinglarida TDIU o‘rni — kuboklar va sovrinlar.",
+    "descriptionEn": "TSUE's position in world and regional university rankings — trophies and prizes.",
+    "aspectRatio": 1.33,
+    "imageUrl": null
+  },
+  {
+    "id": "ex-016",
+    "zone": 4,
+    "titleUz": "Talabalar Yutuqlari",
+    "titleEn": "Student Achievements",
+    "year": 2024,
+    "descriptionUz": "Talabalarimizning xalqaro olimpiadalar va tanlovlardagi g‘alabalari.",
+    "descriptionEn": "Our students' victories at international olympiads and competitions.",
+    "aspectRatio": 1.33,
+    "imageUrl": null
+  }
+]
