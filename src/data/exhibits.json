@@ -8,7 +8,7 @@
     "descriptionUz": "1931-yilda tashkil topgan institut universitetning poydevorini qo‘ydi. Ushbu eksponat asos solinish davri hujjatlari va tarixiy fotosuratlarini o‘z ichiga oladi.",
     "descriptionEn": "Founded in 1931, the institute laid the foundation of the university. This exhibit presents founding-era documents and historical photographs.",
     "aspectRatio": 1.33,
-    "imageUrl": null
+    "imageUrl": "/assets/exhibits/foundations_01.webp"
   },
   {
     "id": "ex-002",
@@ -19,7 +19,7 @@
     "descriptionUz": "Universitetning ilk o‘quv binolari va arxitekturasi. Hozirgi kampusning tarixiy ildizlari.",
     "descriptionEn": "The university's first academic buildings and architecture — the historical roots of today's campus.",
     "aspectRatio": 1.33,
-    "imageUrl": null
+    "imageUrl": "/assets/exhibits/foundations_02.webp"
   },
   {
     "id": "ex-003",
@@ -30,7 +30,7 @@
     "descriptionUz": "Ilk talabalar avlodi — iqtisodiy ta’limning asoschilarining portretlari va o‘quv hayoti lavhalari.",
     "descriptionEn": "The first generation of students — portraits and scenes of academic life of the founders of economic education.",
     "aspectRatio": 1.33,
-    "imageUrl": null
+    "imageUrl": "/assets/exhibits/foundations_03.webp"
   },
   {
     "id": "ex-004",
@@ -41,7 +41,7 @@
     "descriptionUz": "Institutning dastlabki ustavasi va o‘quv nizomlari — akademik an’analarining yozma asoslari.",
     "descriptionEn": "The institute's first charter and academic regulations — the written basis of academic traditions.",
     "aspectRatio": 1.0,
-    "imageUrl": null
+    "imageUrl": "/assets/exhibits/foundations_04.webp"
   },
   {
     "id": "ex-005",
@@ -52,7 +52,7 @@
     "descriptionUz": "Universitetning birinchi rektorlari davri. Oltin ramkali portretlar galereyasi — akademik rahbarlik tarixi.",
     "descriptionEn": "The era of the university's first rectors. A golden-framed portrait gallery — the history of academic leadership.",
     "aspectRatio": 0.8,
-    "imageUrl": null
+    "imageUrl": "/assets/exhibits/rectors_05.webp"
   },
   {
     "id": "ex-006",
@@ -63,7 +63,7 @@
     "descriptionUz": "Urushdan keyingi tiklanish davri rektorlari. Institutning barqaror rivojlanish bosqichi.",
     "descriptionEn": "Rectors of the post-war reconstruction era — a period of steady institutional growth.",
     "aspectRatio": 0.8,
-    "imageUrl": null
+    "imageUrl": "/assets/exhibits/rectors_06.webp"
   },
   {
     "id": "ex-007",
@@ -74,7 +74,7 @@
     "descriptionUz": "Kengayish va yangi fakultetlar tashkil topgan davr rahbarlari.",
     "descriptionEn": "Leaders of the expansion era, when new faculties were established.",
     "aspectRatio": 0.8,
-    "imageUrl": null
+    "imageUrl": "/assets/exhibits/rectors_07.webp"
   },
   {
     "id": "ex-008",
@@ -85,7 +85,7 @@
     "descriptionUz": "Mustaqillik davri — universitetning yangi rivojlanish strategiyasi asoschilari.",
     "descriptionEn": "The independence era — founders of the university's new development strategy.",
     "aspectRatio": 0.8,
-    "imageUrl": null
+    "imageUrl": "/assets/exhibits/rectors_08.webp"
   },
   {
     "id": "ex-009",
@@ -96,7 +96,7 @@
     "descriptionUz": "Zamonaviy davr rahbarlari — xalqaro hamkorlik va raqamli transformatsiya yetakchilari.",
     "descriptionEn": "Modern-era leaders — champions of international cooperation and digital transformation.",
     "aspectRatio": 0.8,
-    "imageUrl": null
+    "imageUrl": "/assets/exhibits/digital_09.webp"
   },
   {
     "id": "ex-010",
@@ -107,7 +107,7 @@
     "descriptionUz": "Global iqtisodiy hamkorlik va raqamli transformatsiyani ramzlovchi aylanuvchi golografik globus.",
     "descriptionEn": "A rotating holographic globe symbolizing global economic cooperation and digital transformation.",
     "aspectRatio": 1.0,
-    "imageUrl": null
+    "imageUrl": "/assets/exhibits/digital_10.webp"
   },
   {
     "id": "ex-011",
@@ -118,7 +118,7 @@
     "descriptionUz": "Universitet kampusining stilizatsiyalangan 3D modeli — zamonaviy arxitektura va o‘quv muhiti.",
     "descriptionEn": "A stylized 3D model of the university campus — modern architecture and learning environment.",
     "aspectRatio": 1.33,
-    "imageUrl": null
+    "imageUrl": "/assets/exhibits/digital_11.webp"
   },
   {
     "id": "ex-012",
@@ -129,7 +129,7 @@
     "descriptionUz": "Yorug‘ ma’lumotlar kubi — katta ma’lumotlar, sun’iy intellekt va iqtisodiy tahlil kelajagi.",
     "descriptionEn": "A glowing data cube — the future of big data, artificial intelligence and economic analytics.",
     "aspectRatio": 1.0,
-    "imageUrl": null
+    "imageUrl": "/assets/exhibits/digital_12.webp"
   },
   {
     "id": "ex-013",
@@ -140,7 +140,7 @@
     "descriptionUz": "Universitetning xalqaro e’tiroflari va mukofotlari — yoritilgan vitrinalarda saqlanadi.",
     "descriptionEn": "The university's international awards and honors, preserved in illuminated display cases.",
     "aspectRatio": 1.33,
-    "imageUrl": null
+    "imageUrl": "/assets/exhibits/achievements_13.webp"
   },
   {
     "id": "ex-014",
@@ -151,7 +151,7 @@
     "descriptionUz": "Akademik yutuqlar diplomlari va xalqaro tashkilotlar e’tiroflari.",
     "descriptionEn": "Diplomas of academic achievement and recognitions from international organizations.",
     "aspectRatio": 1.33,
-    "imageUrl": null
+    "imageUrl": "/assets/exhibits/achievements_14.webp"
   },
   {
     "id": "ex-015",
@@ -162,7 +162,7 @@
     "descriptionUz": "Jahon va mintaqaviy universitet reytinglarida TDIU o‘rni — kuboklar va sovrinlar.",
     "descriptionEn": "TSUE's position in world and regional university rankings — trophies and prizes.",
     "aspectRatio": 1.33,
-    "imageUrl": null
+    "imageUrl": "/assets/exhibits/achievements_15.webp"
   },
   {
     "id": "ex-016",
@@ -173,6 +173,6 @@
     "descriptionUz": "Talabalarimizning xalqaro olimpiadalar va tanlovlardagi g‘alabalari.",
     "descriptionEn": "Our students' victories at international olympiads and competitions.",
     "aspectRatio": 1.33,
-    "imageUrl": null
+    "imageUrl": "/assets/exhibits/achievements_16.webp"
   }
 ]

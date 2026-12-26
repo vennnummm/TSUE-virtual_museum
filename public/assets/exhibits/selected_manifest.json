@@ -1,0 +1,26 @@
+{
+  "foundations": [
+    "/assets/exhibits/foundations_01.webp",
+    "/assets/exhibits/foundations_02.webp",
+    "/assets/exhibits/foundations_03.webp",
+    "/assets/exhibits/foundations_04.webp"
+  ],
+  "rectors": [
+    "/assets/exhibits/rectors_05.webp",
+    "/assets/exhibits/rectors_06.webp",
+    "/assets/exhibits/rectors_07.webp",
+    "/assets/exhibits/rectors_08.webp"
+  ],
+  "digital": [
+    "/assets/exhibits/digital_09.webp",
+    "/assets/exhibits/digital_10.webp",
+    "/assets/exhibits/digital_11.webp",
+    "/assets/exhibits/digital_12.webp"
+  ],
+  "achievements": [
+    "/assets/exhibits/achievements_13.webp",
+    "/assets/exhibits/achievements_14.webp",
+    "/assets/exhibits/achievements_15.webp",
+    "/assets/exhibits/achievements_16.webp"
+  ]
+}
