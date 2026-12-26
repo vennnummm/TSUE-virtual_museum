@@ -1,0 +1,25 @@
+{
+  // Cloudflare Workers — static assets deployment for the TDIU Virtual Museum.
+  // https://developers.cloudflare.com/workers/static-assets/
+
+  "$schema": "node_modules/wrangler/config-schema.json",
+
+  "name": "tsue-virtual-museum",
+
+  // Pin to the scaffold date; bump when you adopt a newer Workers runtime feature.
+  "compatibility_date": "2026-12-26",
+
+  "assets": {
+    // Vite build output (`npm run build`). dist/ is gitignored on purpose —
+    // CI builds it before `wrangler deploy`, so it is never committed.
+    "directory": "./dist",
+
+    // Exposes the bundle to a Worker as `env.ASSETS`. Harmless for this
+    // assets-only deploy, and required the moment an entry point is added.
+    "binding": "ASSETS",
+
+    // Serve dist/index.html for unknown paths, so a hard refresh on any
+    // client-side route still resolves instead of returning 404.
+    "not_found_handling": "single-page-application"
+  }
+}
